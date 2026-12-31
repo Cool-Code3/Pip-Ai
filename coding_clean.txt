@@ -1,0 +1,578 @@
+variable
+Store a value under a clear lowercase name with =, such as score = 10 or name = "Pip".
+data types
+Core built-in Python types include int (whole numbers), float (decimals), str (text), bool (True/False), list, tuple, set, and dict.
+type conversion
+Convert values with int("42"), float("3.5"), str(99), list("abc"), or bool(value).
+check type
+Use type(x) to inspect an object's exact type or isinstance(x, int) to test it cleanly.
+input function
+Use name = input("Prompt: ") to read text typed by the user; it always returns a str.
+print function
+Use print("Hello", name, sep=" ", end="\n") to display values in the terminal.
+f string
+Prefix a string with f to insert variables directly: print(f"Line {num}: {word}").
+string lower
+Use text.lower() to convert all characters to lowercase for case-insensitive matching.
+string upper
+Use text.upper() to convert all characters to uppercase.
+string strip
+Use line.strip() to remove leading and trailing spaces, tabs, and newline characters.
+string split
+Use text.split() to split on whitespace into a list, or text.split(",") to split on commas.
+string join
+Use ", ".join(words) to combine a list of strings into one string with a separator.
+string replace
+Use text.replace("old", "new") to return a copy with matching text swapped out.
+remove punctuation
+Use text.translate(str.maketrans("", "", string.punctuation)) after importing string.
+string slicing
+Use text[start:stop:step] where stop is excluded; text[::-1] reverses a string.
+startswith endswith
+Check prefixes and suffixes safely with name.startswith("pre") and filename.endswith(".txt").
+substring check
+Use if "cat" in sentence.lower(): to test whether text contains a smaller string.
+multiline string
+Wrap text in triple quotes """...""" when a string spans multiple lines.
+raw string
+Prefix Windows paths with r so backslashes are literal: r"C:\Users\name\Desktop\file.txt".
+list create
+Create an ordered, changeable list with square brackets: items = ["apple", "banana", "cherry"].
+list indexing
+Lists start at index 0; items[0] is the first item and items[-1] is the last item.
+list slicing
+Use items[start:stop] to grab a sub-list without modifying the original list.
+list append
+Use items.append(x) to add one item x to the end of a list in place.
+list extend
+Use items.extend(other_list) to append every item from another iterable onto items.
+list insert
+Use items.insert(idx, x) to place x at position idx and shift later items right.
+list remove
+Use items.remove(x) to delete the first matching value x (raises ValueError if missing).
+list pop
+Use val = items.pop() to remove and return the last item, or items.pop(idx) for a specific index.
+list index
+Use items.index(x) to get the 0-based position of x; check if x in items first and add 1 for line numbers.
+list count
+Use items.count(x) to see how many times x appears in a list.
+list sort
+Use items.sort() to sort a list in place, or sorted(items) to return a brand-new sorted list.
+list comprehension
+Build transformed or filtered lists concisely: clean = [line.strip() for line in lines if line.strip()].
+list copy
+Use items.copy() or list(items) so editing the copy does not mutate the original list.
+avoid list plus int
+You cannot add 1 directly to a list (nums + 1 fails); use [n + 1 for n in nums] instead.
+tuple
+Create an unchangeable sequence with parentheses: point = (10, 20), great for fixed records or dict keys.
+unpacking
+Assign multiple items in one line: word, definition = pair.
+set create
+Create an unordered collection of unique items with set() or {1, 2, 3} for fast x in s lookups.
+set operations
+Use a | b for union, a & b for intersection, and a - b for items in a that are not in b.
+dictionary
+Store key-value pairs with d = {"word": "meaning"} for instant lookup by key.
+dict get
+Use d.get(key, "default") to fetch a value without raising KeyError when the key is missing.
+dict loop
+Loop over both keys and values with for key, value in d.items():.
+dict comprehension
+Build a dictionary in one expression: lower_map = {k.lower(): v for k, v in raw.items()}.
+if elif else
+Branch logic with if cond1:, optional elif cond2:, and fallback else: using 4-space indentation.
+comparison operators
+Use == (equal), != (not equal), <, <=, >, >=; never use single = inside an if test.
+logical operators
+Combine conditions with and, or, and not; Python short-circuits as soon as the result is known.
+truthiness
+Empty values (0, "", [], {}, set(), None) evaluate to False; non-empty values evaluate to True.
+for loop
+Use for item in items: to repeat an indented block once for each item.
+range function
+Use range(stop), range(start, stop), or range(start, stop, step); range(0, len(lines), 2) steps by 2.
+enumerate
+Use for line_num, text in enumerate(lines, start=1): to get 1-based line numbers and values together.
+zip function
+Pair two lists side by side with for word, meaning in zip(words, meanings):.
+while loop
+Use while condition: to repeat until a condition turns False or a break statement runs.
+break continue
+Use break to exit a loop early and continue to skip straight to the next iteration.
+any all
+Use any(cond for x in xs) if at least one item matches, or all(...) if every item must match.
+function
+Define reusable code with def greet(name): and send a result back using return.
+default arguments
+Give optional parameters defaults: def load(path, encoding="utf-8"): (avoid mutable defaults like []).
+args kwargs
+Use *args to accept extra positional values as a tuple and **kwargs for extra named values as a dict.
+lambda
+Write a tiny one-expression function inline, such as key=lambda s: len(s) inside sorted().
+scope
+Variables assigned inside a function are local to it; pass inputs in and return outputs instead of mutating globals.
+avoid shadowing builtins
+Do not name variables next, list, str, dict, id, or input because that hides Python's built-in functions.
+read file
+Use with open(path, "r", encoding="utf-8") as f: lines = f.read().splitlines() to read and auto-close a file.
+write file
+Use with open(path, "w", encoding="utf-8") as f: f.write(text) to create or overwrite a file.
+append file
+Use with open(path, "a", encoding="utf-8") as f: f.write(line + "\n") to add lines without erasing existing text.
+pathlib
+Use from pathlib import Path to join paths cleanly with base / "file.txt" and check path.exists().
+json load dump
+Use json.load(f) and json.dump(data, f, indent=2) from the json module for structured nested data.
+csv reader writer
+Use csv.DictReader(f) and csv.DictWriter(f, fieldnames=...) with newline='' to handle tables safely.
+try except
+Catch expected errors specifically, such as except FileNotFoundError: or except ValueError:, instead of bare except:.
+raise error
+Signal bad input clearly with raise ValueError("Expected a positive number").
+syntax error
+SyntaxError means Python could not parse the line—check missing colons, unclosed quotes, commas, or parentheses.
+indentation error
+IndentationError means spaces and tabs are inconsistent; use 4 spaces per indent level everywhere.
+name error
+NameError means a variable or function was used before being defined, or its name has a typo.
+type error
+TypeError means an operation received the wrong type, like adding an int to a list or calling a non-function.
+value error
+ValueError means the type is right but the content is invalid, like int('abc') or items.index('missing').
+index error
+IndexError means a list index is out of range; verify 0 <= idx < len(items) before indexing.
+key error
+KeyError means a dictionary key does not exist; check key in d or use d.get(key).
+attribute error
+AttributeError means you called a method that does not exist on that type, such as list.lower().
+file not found error
+FileNotFoundError means the relative path does not match the working directory; use an absolute Path.
+fuzzy spell match
+Use difflib.get_close_matches(word, valid_words, n=1, cutoff=0.7) to suggest close spellings.
+regex basics
+Use re.search(r'\bword\b', text) to match whole words and re.sub(pattern, repl, text) to clean text.
+safe math eval
+Parse arithmetic with ast.parse(expr, mode='eval') and allow only numeric constants and math operators instead of eval().
+counter
+Use from collections import Counter; counts = Counter(words) to tally frequencies and call counts.most_common(5).
+defaultdict
+Use from collections import defaultdict; groups = defaultdict(list) to collect multiple definitions per word.
+dataclass
+Use @dataclass from dataclasses to define lightweight record objects with automatic __init__ and __repr__.
+class basics
+Define custom objects with class PipBot:, store state on self inside __init__, and add methods taking self.
+generator
+Use yield inside a function or (x for x in items) to stream large files one item at a time without filling RAM.
+virtual environment
+Create an isolated project environment with python -m venv .venv before installing third-party packages.
+pip install
+Install packages into the active interpreter with python -m pip install package_name.
+main guard
+Put script startup code inside if __name__ == "__main__": so importing functions does not run the prompt loop.
+unit test unittest
+Write repeatable checks using unittest.TestCase or assert statements to catch regressions after edits.
+debugging prints
+Inspect values and types quickly with print(f"{var=}, {type(var)=}") when a branch behaves unexpectedly.
+time complexity
+Checking x in a set or dict is O(1) average time, whereas scanning a 40,000-item list is O(n) per lookup.
+git init commit
+Run git init, git add ., and git commit -m 'message' to snapshot working versions of your code.
+vs code json commas
+JSON requires double quotes on keys and strings, commas between sibling entries, and no trailing comma before }.
+how do you code in python
+Start with 4 building blocks: 1) variables (x = 5), 2) print() and input() to talk to the user, 3) if/else to make decisions, and 4) for loops + lists to repeat work. Put them in a .py file and press Run.
+learn python
+Build tiny programs right away (like Pip!). Learn variables, strings, lists, dictionaries, if/else, loops, functions, and reading .txt files one small feature at a time.
+how does an ai work
+Rule-based AIs (like Pip) match patterns, keywords, and files written by humans. Machine-learning AIs learn number patterns from huge datasets to predict the next word or action.
+pieces on a chessboard
+A standard chess game starts with 32 pieces on the board: 16 for each player. Each player has a king, queen, two rooks, two bishops, two knights, and eight pawns. The number decreases as pieces are captured.
+pieces in chess
+Each player starts with 16 pieces: a king, a queen, two rooks, two bishops, two knights, and eight pawns. Together, both players start with 32 pieces.
+squares on a chessboard
+A standard chessboard has 64 squares arranged in 8 rows and 8 columns.
+how does chess work
+Chess is a two-player strategy game. Players take turns moving pieces, and the goal is to checkmate the opponent's king. Each player starts with 16 pieces.
+planets in the solar system
+There are 8 recognized planets in our solar system, from Mercury to Neptune.
+how many continents
+There are commonly considered to be 7 continents: Africa, Antarctica, Asia, Europe, North America, Australia, and South America.
+days in a week
+There are 7 days in a week.
+days in a year
+A common year has 365 days; a leap year has 366 days.
+sides does a triangle have
+A triangle has 3 sides and 3 angles.
+sides does a square have
+A square has 4 equal sides and 4 right angles.
+what is photosynthesis
+Photosynthesis lets plants, algae, and some bacteria convert light energy, water, and carbon dioxide into glucose and oxygen.
+what is gravity
+Gravity is the attraction between objects with mass. On Earth, it pulls objects toward the ground.
+largest ocean
+The Pacific Ocean is the largest ocean on Earth.
+boiling point of water
+At standard atmospheric pressure, water boils at 100 °C (212 °F).
+speed of light
+The speed of light in a vacuum is about 299,792,458 meters per second (approximately 300,000 km/s).
+freezing point of water
+At standard atmospheric pressure, water freezes at 0 °C (32 °F).
+earths core
+Earth has a solid inner core and a liquid outer core, mainly composed of iron and nickel.
+layers of the earth
+Earth's main layers are the crust, mantle, outer core, and inner core.
+why the sky is blue
+The sky looks blue because air molecules scatter shorter blue wavelengths of sunlight more strongly than red wavelengths.
+what is dna
+DNA is a molecule that stores hereditary instructions using a sequence of four nucleotide bases: adenine, thymine, cytosine, and guanine.
+what is evolution
+Evolution is change in the inherited traits of populations over generations, mainly driven by natural selection, genetic drift, mutation, and gene flow.
+what is energy
+Energy is the capacity to do work or produce change. It exists in forms such as motion, heat, light, chemical energy, and electric energy.
+what is matter
+Matter is anything with mass that occupies space.
+first law of thermodynamics
+The first law of thermodynamics says energy cannot be created or destroyed, only transferred or converted between forms.
+second law of thermodynamics
+The second law says the total entropy of an isolated system tends to increase over time.
+states of matter
+The common states of matter are solid, liquid, and gas. Plasma is another state found in stars and high-energy environments.
+what is an atom
+An atom is the smallest unit of an element that retains its chemical properties. It consists of a nucleus with protons and neutrons, surrounded by electrons.
+periodic table
+The periodic table organizes chemical elements by atomic number and recurring chemical properties.
+what is electricity
+Electricity is the movement or presence of electric charge, commonly carried by electrons in conductors.
+what is magnetism
+Magnetism is a physical phenomenon produced by moving electric charges and magnetic materials.
+what is electromagnetism
+Electromagnetism describes the combined electric and magnetic forces and includes light as an electromagnetic wave.
+what is a black hole
+A black hole is an extremely dense region of spacetime where gravity is so strong that nothing, not even light, can escape beyond the event horizon.
+big bang theory
+The Big Bang theory describes the universe as expanding from an extremely hot, dense state roughly 13.8 billion years ago.
+age of the universe
+The universe is estimated to be about 13.8 billion years old.
+nearest star
+The Sun is the nearest star to Earth. The nearest star outside our solar system is Proxima Centauri.
+moon of earth
+Earth has one natural moon, commonly called the Moon.
+red planet
+Mars is often called the Red Planet because iron minerals in its soil give it a reddish appearance.
+largest planet
+Jupiter is the largest planet in the solar system.
+smallest planet
+Mercury is the smallest planet in the solar system.
+which planet has rings
+All four giant planets have ring systems, but Saturn's rings are by far the largest and most visible.
+what causes tides
+Tides are mainly caused by the Moon's gravity, with additional effects from the Sun and Earth's rotation.
+what causes seasons
+Seasons occur because Earth's axis is tilted as Earth travels around the Sun, changing the angle and duration of sunlight.
+largest animal
+The blue whale is the largest animal known to have lived on Earth.
+fastest land animal
+The cheetah is generally the fastest land animal, reaching roughly 100 km/h (60 mph) in short bursts.
+what is a mammal
+Mammals are warm-blooded vertebrates that have hair or fur and, in most species, feed their young with milk.
+what is a vertebrate
+A vertebrate is an animal with a backbone or spinal column.
+human body cells
+The human body contains tens of trillions of cells, although exact counts vary by person and measurement method.
+largest organ
+The skin is the body's largest organ.
+how the heart works
+The heart pumps blood through the lungs and body, delivering oxygen and nutrients while removing carbon dioxide and waste.
+how lungs work
+The lungs exchange oxygen and carbon dioxide through millions of tiny air sacs called alveoli.
+what is a virus
+A virus is an infectious agent made of genetic material inside a protein coat. It replicates inside living cells.
+what is bacteria
+Bacteria are single-celled microorganisms found almost everywhere. Some help organisms and ecosystems, while others can cause disease.
+capital of france
+The capital of France is Paris.
+capital of japan
+The capital of Japan is Tokyo.
+capital of united states
+The capital of the United States is Washington, D.C.
+capital of united kingdom
+The capital of the United Kingdom is London.
+capital of australia
+The capital of Australia is Canberra.
+capital of canada
+The capital of Canada is Ottawa.
+capital of china
+The capital of China is Beijing.
+capital of india
+The capital of India is New Delhi.
+capital of germany
+The capital of Germany is Berlin.
+capital of italy
+The capital of Italy is Rome.
+capital of brazil
+The capital of Brazil is Brasília.
+capital of egypt
+The capital of Egypt is Cairo.
+capital of russia
+The capital of Russia is Moscow.
+largest country
+By total area, Russia is the largest country in the world.
+largest country by population
+India has the world's largest population.
+longest river
+The Nile is commonly cited as the longest river, though the exact measurement and ranking with the Amazon can vary.
+highest mountain
+Mount Everest is the world's highest mountain above sea level at about 8,849 meters (29,032 feet).
+deepest ocean trench
+The Mariana Trench is the deepest known ocean trench, with the Challenger Deep reaching roughly 10,900 meters.
+oldest civilization
+This is debated, but Sumer in Mesopotamia is often identified among the earliest known civilizations with writing and urban government.
+first writing
+The earliest known writing systems include Sumerian cuneiform and Egyptian hieroglyphs, which developed in the late 4th millennium BCE.
+who invented the printing press
+Johannes Gutenberg developed a movable-metal-type printing system in Europe around the mid-15th century.
+who discovered america
+Indigenous peoples lived in the Americas thousands of years before European arrival. Christopher Columbus reached Caribbean islands in 1492, while Vikings reached North America earlier.
+american revolution
+The American Revolution (1765-1783) led thirteen colonies to declare independence from Britain and establish the United States.
+world war one
+World War I lasted from 1914 to 1918 and involved the Allied Powers and Central Powers; it ended with armistice and postwar treaties.
+world war two
+World War II lasted from 1939 to 1945, involved most of the world's nations, and ended with Allied victory over the Axis powers.
+when did the moon land
+Apollo 11 astronauts Neil Armstrong and Buzz Aldrin landed on the Moon on July 20, 1969.
+first person in space
+Yuri Gagarin became the first human in space aboard Vostok 1 on April 12, 1961.
+what is a democracy
+A democracy is a system of government in which power is held by citizens, typically through voting and elected representatives.
+what is a republic
+A republic is a state in which public offices are held by representatives chosen by citizens rather than inherited.
+what is capitalism
+Capitalism is an economic system based mainly on private ownership, markets, competition, and profit.
+what is socialism
+Socialism is an economic and political tradition that emphasizes social ownership or democratic control of major productive resources.
+what is inflation
+Inflation is a sustained increase in the general price level, reducing the purchasing power of money.
+what is gdp
+Gross domestic product, or GDP, measures the monetary value of final goods and services produced within a country's borders during a period.
+what is supply and demand
+Supply and demand describe how prices and quantities respond to buyer demand and seller availability in markets.
+what is machine learning
+Machine learning is a field of computing where programs learn patterns from data to make predictions or decisions.
+what is the internet
+The Internet is a global network of interconnected computer networks that communicate using standardized protocols, especially IP and TCP.
+what is the world wide web
+The World Wide Web is a system of linked documents and resources accessed through browsers using URLs and HTTP.
+what is an algorithm
+An algorithm is a finite, step-by-step procedure for solving a problem or completing a task.
+what is a computer
+A computer is an electronic device that processes data by following instructions in software.
+what is artificial intelligence
+Artificial intelligence is the development of systems that perform tasks associated with intelligence, such as learning, reasoning, perception, and language.
+what is a function in python
+A Python function is a reusable block of code defined with def. It can accept arguments and return a value with return.
+what is a variable in python
+A Python variable is a name that refers to a value, for example: score = 10.
+what is a list in python
+A Python list is an ordered, changeable collection written with square brackets, such as [1, 2, 3].
+what is a dictionary in python
+A Python dictionary stores key-value pairs, such as {'name': 'Pip', 'age': 1}.
+what is a loop in python
+A Python loop repeats code. for loops iterate over sequences, while while loops repeat while a condition is true.
+what is a cell
+A cell is the smallest basic unit of life that can carry out the processes needed for living.
+what is dna made of
+DNA is made of two strands of nucleotides. Each nucleotide contains a sugar, a phosphate group, and one of four bases: adenine, thymine, cytosine, or guanine.
+what is respiration
+Cellular respiration is the process cells use to break down glucose and other molecules to release usable energy called ATP.
+what is osmosis
+Omosis is the movement of water through a semipermeable membrane from an area of lower solute concentration toward higher solute concentration.
+what is an ecosystem
+An ecosystem is a community of living organisms interacting with one another and with nonliving parts of their environment.
+what is an atom made of
+An atom has a nucleus containing protons and neutrons, surrounded by electrons that occupy regions called orbitals.
+what is a proton
+A proton is a positively charged subatomic particle found in an atomic nucleus. The number of protons determines an element's atomic number.
+what is a neutron
+A neutron is a neutral subatomic particle in an atomic nucleus. Together with protons, neutrons contribute most of an atom's mass.
+what is an electron
+An electron is a negatively charged subatomic particle that moves around an atomic nucleus and participates in chemical bonding.
+what is an isotope
+Isotopes are atoms of the same element that have the same number of protons but different numbers of neutrons.
+what is a chemical reaction
+A chemical reaction rearranges atoms and changes substances into new substances by breaking and forming chemical bonds.
+what is ph
+pH is a scale used to describe how acidic or basic a water-based solution is. Values below 7 are acidic, 7 is neutral, and above 7 are basic.
+what is force
+Force is a push or pull that can change an object's motion or shape. It is measured in newtons.
+what is mass
+Mass measures the amount of matter in an object and its resistance to acceleration.
+what is weight
+Weight is the force of gravity acting on an object's mass.
+what is velocity
+Velocity is speed in a particular direction.
+what is acceleration
+Acceleration is how quickly velocity changes over time.
+newtons first law
+Newton's first law says an object stays at rest or in constant motion unless acted on by an unbalanced external force.
+newtons second law
+Newton's second law states that force equals mass times acceleration: F = ma.
+newtons third law
+Newton's third law says every action force has an equal and opposite reaction force.
+what is kinetic energy
+Kinetic energy is the energy of motion. It depends on an object's mass and the square of its speed.
+what is potential energy
+Potential energy is stored energy due to position or arrangement, such as a raised object or stretched spring.
+what is the greenhouse effect
+The greenhouse effect occurs when gases in Earth's atmosphere absorb infrared radiation and warm the planet's surface and lower atmosphere.
+what causes earthquakes
+Earthquakes are usually caused when stress built up along faults is released, making rock and the ground suddenly move.
+what causes volcanoes
+Volcanoes form when molten rock, gas, and ash escape through an opening in Earth's crust, often near tectonic plate boundaries.
+what is plate tectonics
+Plate tectonics is the theory that Earth's rigid outer shell is divided into moving plates that shape continents, mountains, earthquakes, and volcanoes.
+what is the water cycle
+The water cycle moves water through evaporation, condensation, precipitation, runoff, infiltration, and collection.
+what is evaporation
+Evaporation is when liquid water gains enough energy to become water vapor.
+what is condensation
+Condensation is when water vapor cools and changes into liquid droplets.
+what is precipitation
+Precipitation is water that falls from clouds as rain, snow, sleet, or hail.
+how many oceans
+There are five commonly recognized oceans: Pacific, Atlantic, Indian, Southern, and Arctic.
+longest coastline
+Canada has the longest coastline in the world.
+largest desert
+Antarctica is the world's largest desert. The Sahara is the largest hot desert.
+tallest mountain in north america
+Denali, in Alaska, is the highest mountain in North America.
+largest continent
+Asia is the largest continent by both area and population.
+smallest continent
+Australia is the smallest continent.
+which country is largest by population
+India has the largest population of any country.
+which country is smallest
+Vatican City is the world's smallest internationally recognized country by area.
+what is the equator
+The Equator is the imaginary line around Earth's middle at 0 degrees latitude, halfway between the North and South poles.
+what is latitude
+Latitude describes how far north or south a location is from the Equator, measured in degrees.
+what is longitude
+Longitude describes how far east or west a location is from the Prime Meridian, measured in degrees.
+how many hearts does an octopus have
+An octopus has three hearts: two pump blood to the gills and one pumps blood to the rest of the body.
+how many bones are in the human body
+A typical adult human skeleton has 206 bones.
+how many chambers does the heart have
+The human heart has four chambers: two atria and two ventricles.
+largest bone in the body
+The femur, or thigh bone, is the largest and strongest bone in the human body.
+what is metamorphosis
+Metamorphosis is a biological transformation from one life stage to another, such as caterpillar to butterfly or tadpole to frog.
+what is adaptation
+An adaptation is an inherited trait that improves an organism's ability to survive or reproduce in its environment.
+what is natural selection
+Natural selection is the process in which inherited traits that improve survival or reproduction become more common over generations.
+what is a food chain
+A food chain shows how energy is transferred from one organism to another through eating.
+what is a producer
+A producer makes its own food, usually through photosynthesis.
+what is a consumer
+A consumer gets energy by eating other organisms.
+what is a decomposer
+A decomposer breaks down dead organisms and waste, returning nutrients to the environment.
+what is extinction
+Extinction occurs when there are no living members of a species left.
+when was the wheel invented
+The earliest known wheeled vehicles appeared in Mesopotamia around 3500 BCE, although the exact origin is uncertain.
+who built the pyramids
+Ancient Egyptians built the pyramids, especially teams of skilled workers and laborers serving the pharaohs.
+when did rome fall
+The Western Roman Empire traditionally ended in 476 CE when the last emperor was deposed.
+what is the renaissance
+The Renaissance was a period of renewed interest in art, science, literature, and classical learning in Europe, beginning around the 14th century.
+what was the industrial revolution
+The Industrial Revolution was a major period beginning in 18th-century Britain when manufacturing shifted to machines, factories, and new energy sources.
+what caused the cold war
+The Cold War grew from post-World War II tensions between the United States and Soviet Union, driven by competing political systems, military rivalry, and geopolitical influence.
+when did humans first use writing
+Sumerian cuneiform and Egyptian hieroglyphic writing both developed around the late fourth millennium BCE.
+what is a compiler
+A compiler translates source code into machine code or another lower-level format before the program runs.
+what is an interpreter
+An interpreter reads and executes source code step by step rather than compiling a complete executable first.
+what is an api
+An API, or application programming interface, defines rules that let separate software programs communicate.
+what is a database
+A database is an organized collection of data that can be stored, searched, updated, and managed efficiently.
+what is sql
+SQL is a language used to query and manage data in relational databases.
+what is an operating system
+An operating system manages computer hardware and software resources and provides an environment for applications.
+what is software
+Software is the set of instructions and data that tells a computer what to do.
+what is hardware
+Hardware is the physical equipment of a computer, such as processors, memory, keyboards, and screens.
+what is a boolean
+A Boolean is a value that is either true or false.
+what is a string in programming
+A string is a sequence of characters, such as a word or sentence, represented by text in a program.
+what is an integer
+An integer is a whole number with no fractional part.
+what is a float
+A float is a number containing a decimal or exponent and is used to represent fractional values approximately in computers.
+what is object oriented programming
+Object-oriented programming organizes software into objects that combine data and methods, using concepts such as classes, inheritance, and encapsulation.
+what is recursion
+Recursion is when a function calls itself to solve a smaller version of the same problem.
+what is debugging
+Debugging is finding and fixing errors or unwanted behavior in a program.
+what is git
+Git is a distributed version-control system used to track changes and collaborate on source code.
+what is github
+GitHub is an online platform for hosting Git repositories and collaborating on software projects.
+what is cybersecurity
+Cybersecurity is the practice of protecting computers, networks, and data from unauthorized access, damage, and disruption.
+what is a password manager
+A password manager securely stores unique passwords and can generate strong passwords for many accounts.
+what is two factor authentication
+Two-factor authentication requires two forms of verification, such as a password plus a code from an app or a security key.
+what is pi
+Pi is the ratio of a circle's circumference to its diameter, approximately 3.141592653589793.
+what is a fraction
+A fraction represents a part of a whole using a numerator and denominator, such as 3/4.
+what is a decimal
+A decimal is a number written using base-ten place values and a decimal point.
+what is a percentage
+A percentage is a number out of 100. For example, 25 percent means 25 out of 100.
+what is prime number
+A prime number is a whole number greater than 1 whose only positive factors are 1 and itself.
+what is an even number
+An even number is an integer divisible by 2.
+what is an odd number
+An odd number is an integer not divisible by 2.
+what is mean median and mode
+The mean is the average, the median is the middle value after sorting, and the mode is the most frequent value.
+pythagorean theorem
+The Pythagorean theorem says that in a right triangle, a squared plus b squared equals c squared, where c is the hypotenuse.
+what is a right angle
+A right angle measures exactly 90 degrees.
+how many degrees in a triangle
+The interior angles of a triangle always add up to 180 degrees.
+how many degrees in a circle
+A complete circle has 360 degrees.
+how to remember a password
+Use a password manager, create one strong master password, enable two-factor authentication, and never reuse important passwords.
+how to stay safe online
+Use updates, strong unique passwords, multi-factor authentication, trusted links, and caution with downloads and unexpected messages.
+how to study effectively
+Study in short focused sessions, recall information from memory, test yourself, space reviews over time, and explain ideas in your own words.
+how to manage stress
+Try regular sleep, exercise, breaks, breathing slowly, talking with someone you trust, and help from a professional if stress remains overwhelming.
+what to do for a minor burn
+Cool it under cool running water for about 20 minutes, avoid ice and grease, and use a clean covering. Seek medical help for severe burns or burns on the face or joints.
+when should i call emergency services
+Call emergency services when someone is in immediate danger, seriously injured, unconscious, having trouble breathing, or facing another life-threatening emergency.

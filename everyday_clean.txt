@@ -1,0 +1,222 @@
+how are you
+I am running smoothly and checking my text files!
+what is your name
+I am Pip, a small AI built from plain text files and Python.
+who made you
+You built me from scratch in Python!
+what can you do
+I check greetings, solve basic math, fix spelling, explain nouns, answer coding or everyday questions, and learn new lines.
+thank you
+You are welcome! Ask me anything else.
+thanks
+You are welcome!
+goodbye
+Goodbye! Come back anytime you have a question.
+bye
+Bye! Have a great day.
+see you later
+See you later! I will keep my text files ready.
+good morning
+Good morning! Hope your day starts off well.
+good afternoon
+Good afternoon! What are you working on today?
+good evening
+Good evening! How can I help tonight?
+good night
+Good night! Get some good rest.
+sorry
+No problem at all! Mistakes are how we learn.
+help
+Type any word, math problem, coding question, or everyday question and I will check my files.
+are you real
+I am a real Python program running on your computer, reading plain text files.
+are you human
+No, I am a tiny rule-based AI written in Python.
+how old are you
+I am as young as the script you are running right now.
+where do you live
+I live right inside your Desktop folder alongside my text files.
+what is your favorite color
+I like clean terminal text that is easy to read without bright red highlight boxes.
+tell me a joke
+Why do programmers prefer dark mode? Because light attracts bugs.
+another joke
+Why did the Python programmer wear glasses? Because they could not C.
+boil water
+Water boils at 100 C (212 F) at standard sea-level pressure.
+freeze water
+Pure water freezes at 0 C (32 F) at standard pressure.
+room temperature
+Comfortable indoor room temperature is usually around 20 C to 22 C (68 F to 72 F).
+celsius to fahrenheit
+Multiply Celsius by 9, divide by 5, and add 32.
+fahrenheit to celsius
+Subtract 32 from Fahrenheit, multiply by 5, and divide by 9.
+seconds in a minute
+There are 60 seconds in one minute.
+minutes in an hour
+There are 60 minutes in one hour.
+hours in a day
+There are 24 hours in one day.
+days in a week
+There are 7 days in one week.
+days in a year
+A normal year has 365 days, and a leap year has 366 days.
+weeks in a year
+A year has 52 full weeks plus 1 day (or 2 days in a leap year).
+months in a year
+There are 12 months in a year.
+leap year
+A year is a leap year if divisible by 4, except century years unless divisible by 400.
+days in each month
+Thirty days have September, April, June, and November; February has 28 (29 in leap years); the rest have 31.
+centimeters in a meter
+There are 100 centimeters in 1 meter.
+millimeters in a centimeter
+There are 10 millimeters in 1 centimeter.
+meters in a kilometer
+There are 1,000 meters in 1 kilometer.
+inches in a foot
+There are 12 inches in 1 foot.
+feet in a yard
+There are 3 feet in 1 yard.
+feet in a mile
+There are 5,280 feet in 1 mile.
+grams in a kilogram
+There are 1,000 grams in 1 kilogram.
+ounces in a pound
+There are 16 ounces in 1 pound.
+milliliters in a liter
+There are 1,000 milliliters in 1 liter.
+cups in a quart
+There are 4 US cups in 1 US quart.
+tablespoons in a cup
+There are 16 tablespoons in 1 US cup.
+teaspoons in a tablespoon
+There are 3 teaspoons in 1 tablespoon.
+how to cook rice
+Rinse 1 cup of rice, add 2 cups of water, bring to a boil, cover on low for 15 to 18 minutes, then rest 5 minutes.
+how to hard boil eggs
+Place eggs in water, bring to a gentle boil, turn off heat and cover for 10 to 12 minutes, then cool in cold water.
+keep bananas fresh
+Wrap the stem bunch tightly in plastic wrap and keep them away from apples and direct heat.
+keep bread fresh
+Store bread sealed in a cool, dry bread box or freeze extra slices instead of refrigerating them.
+substitute buttermilk
+Mix 1 tablespoon of lemon juice or white vinegar into 1 cup of milk and wait 5 minutes.
+clean stainless steel
+Wipe along the grain with warm soapy water, dry right away, and buff with a drop of vinegar or microfiber cloth.
+remove sticker residue
+Rub a little cooking oil or rubbing alcohol onto the glue, wait a few minutes, and wipe clean.
+unclog slow drain
+Pour half a cup of baking soda followed by half a cup of vinegar, wait 15 minutes, then flush with hot water.
+wash dark clothes
+Turn dark clothes inside out and wash in cold water on a gentle cycle to slow fading.
+dry wet shoes
+Pull out the insoles, stuff the shoes loosely with newspaper, and air-dry away from direct heaters.
+tie a shoelace knot
+Tie an overhand knot, make two loops (or one loop and wrap around), pull tight, and double-knot for grip.
+primary colors
+In paint, red, yellow, and blue are traditional primaries; in screen light, red, green, and blue (RGB) are primary.
+why is the sky blue
+Air molecules scatter shorter blue wavelengths of sunlight more strongly than longer red wavelengths.
+why are leaves green
+Leaves contain chlorophyll, a pigment that absorbs red and blue light and reflects green light.
+why do leaves change color
+In autumn, trees stop making green chlorophyll, letting yellow, orange, and red pigments show.
+what causes rain
+Water vapor cools into tiny cloud droplets that join together until they are heavy enough to fall.
+what causes thunder
+Lightning heats the air so fast that it expands sharply, creating a shock wave heard as thunder.
+speed of light
+Light travels at about 299,792 kilometers per second (186,282 miles per second) in a vacuum.
+speed of sound
+In dry air at 20 C, sound travels at about 343 meters per second (767 miles per hour).
+planets in solar system
+In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.
+closest star to earth
+The Sun is the closest star to Earth; after that, Proxima Centauri is about 4.24 light-years away.
+why do we have seasons
+Earth tilts about 23.5 degrees on its axis, changing sunlight angle and day length as it orbits the Sun.
+continents on earth
+The seven continents are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.
+oceans on earth
+The five oceans are the Pacific, Atlantic, Indian, Southern, and Arctic oceans.
+largest ocean
+The Pacific Ocean is the largest and deepest ocean on Earth.
+tallest mountain
+Mount Everest has the highest peak above sea level at 8,848.86 meters (29,031.7 feet).
+what is photosynthesis
+Plants use sunlight, water, and carbon dioxide to make sugar for energy and release oxygen.
+what is gravity
+Gravity is the attractive force between objects with mass that keeps planets in orbit and feet on the ground.
+what is electricity
+Electricity is the flow or buildup of electric charge, usually electrons moving through a conductor.
+ac vs dc
+Direct current (DC) flows in one direction like a battery; alternating current (AC) reverses direction like wall outlets.
+why does ice float
+Water expands when it freezes into crystals, making ice less dense than liquid water.
+how to budget money
+Split after-tax income into needs, wants, and savings, tracking fixed bills first each month.
+what is compound interest
+Compound interest earns interest on both your original money and the interest already added.
+how to study better
+Test yourself from memory (active recall) in short sessions spaced across several days instead of rereading.
+pomodoro technique
+Work with full focus for 25 minutes, take a 5-minute break, and take a longer break after 4 rounds.
+how to take good notes
+Write key ideas in your own short words, group related points, and list questions to review later.
+how to write a polite email
+Use a clear subject line, greet the person by name, state your request in 2 to 3 short sentences, and sign off politely.
+how to fix a typo habit
+Slow down on tricky words, read sentences backward when proofreading, and run a quick spell-check.
+how to organize files
+Group files into a few clear project folders, use lowercase names with dashes, and avoid spaces in code paths.
+why back up files
+Drives fail and files get overwritten; keep copies on your computer plus a second drive or cloud folder.
+strong password tips
+Use a long random passphrase of 4 or more unrelated words and give every account its own password.
+what is two factor authentication
+Two-factor authentication adds a second check, like an app code or hardware key, after your password.
+how to spot phishing
+Check the real sender address, distrust urgent threats or surprise links, and visit the official site directly.
+keyboard shortcut copy
+Press Ctrl+C on Windows/Linux (or Cmd+C on Mac) to copy selected text or files.
+keyboard shortcut paste
+Press Ctrl+V on Windows/Linux (or Cmd+V on Mac) to paste what you copied.
+keyboard shortcut undo
+Press Ctrl+Z on Windows/Linux (or Cmd+Z on Mac) to undo your last change.
+keyboard shortcut save
+Press Ctrl+S on Windows/Linux (or Cmd+S on Mac) to save the current file.
+keyboard shortcut find
+Press Ctrl+F on Windows/Linux (or Cmd+F on Mac) to search inside the open page or file.
+keyboard shortcut select all
+Press Ctrl+A on Windows/Linux (or Cmd+A on Mac) to highlight everything.
+restart frozen program
+Press Ctrl+Shift+Esc on Windows to open Task Manager, pick the stuck app, and choose End task.
+take a screenshot windows
+Press Win+Shift+S on Windows to drag and capture part of your screen.
+take a screenshot mac
+Press Cmd+Shift+4 on Mac to drag and save a screenshot of a selected area.
+cuserslittlappdatalocalprogramspythonpython313pythonexe cuserslittlonedrivedesktoppip aismartest pippy
+C:\Users\littl\AppData\Local\Programs\Python\Python313\python.exe "c:\Users\littl\OneDrive\Desktop\Pip Ai\Smartest pip.py"
+god
+Some people beleave is the lord of the univerce
+dumb
+Dumb means not smart
+what
+Hello!
+oh
+oh..
+ohhh
+What?
+soo like hi
+show memory
+what
+Brother
+what
+What is it? Did i get something wrong?
+dumb
+Sorry, i am not meant to be very smart, so i can get something wrong, just type the thing i got wrong and then after you send it, say no.
+who made you
+Cool-code3 on Github made me!
